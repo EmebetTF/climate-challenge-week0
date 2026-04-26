@@ -29,22 +29,23 @@ This project aims to:
 ## Repository Structure
 
 ```text
-.
+├── .vscode/
+│   └── settings.json
 ├── .github/
 │   └── workflows/
-│       └── ci.yml
-├── notebooks/
-│   ├── ethiopia_eda.ipynb
-│   └── compare_countries.ipynb
-├── src/
-│   ├── data_cleaning.py
-│   └── eda_utils.py
-├── scripts/
-├── tests/
-├── app/                  # Optional Streamlit dashboard
-├── requirements.txt
+│       └── unittests.yml
 ├── .gitignore
-└── README.md
+├── requirements.txt
+├── README.md
+├── src/
+├── notebooks/
+│   ├── __init__.py
+│   └── README.md
+├── tests/
+│   └── __init__.py
+└── scripts/
+    ├── __init__.py
+    └── README.md
 ```
 
 ---
