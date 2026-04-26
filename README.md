@@ -22,8 +22,6 @@ This project aims to:
 - Explore temperature, precipitation, humidity and wind trends
 - Compare climate variability across five African countries
 - Develop data-driven climate vulnerability insights
-- (Optional) Deliver an interactive Streamlit dashboard
-
 ---
 
 ## Repository Structure
@@ -55,7 +53,7 @@ This project aims to:
 ### Clone Repository
 
 ```bash
-git clone https://github.com/<your-username>/climate-challenge-week0.git
+git clone https://github.com/EmebetTF/climate-challenge-week0.git
 cd climate-challenge-week0
 ```
 
@@ -63,20 +61,12 @@ cd climate-challenge-week0
 
 ## Create Virtual Environment
 
-### macOS / Linux
+### macOS
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
+conda create --name 10academy
+conda activate 10academy
 ```
-
-### Windows
-
-```bash
-python -m venv .venv
-.venv\Scripts\activate
-```
-
 ---
 
 ## Install Dependencies
@@ -148,31 +138,6 @@ This repository uses:
 - Feature branches  
 - Pull-request merges  
 - Conventional Commits  
-
-Examples:
-
-```bash
-init: add repository scaffolding
-ci: add github actions workflow
-feat: add Ethiopia EDA notebook
-```
-
----
-
-## Continuous Integration
-
-GitHub Actions validates:
-
-- Python environment setup
-- Dependency installation
-- Basic CI checks on push and pull request
-
-Workflow:
-
-```text
-.github/workflows/ci.yml
-```
-
 ---
 
 ## Climate Analysis Scope
@@ -197,8 +162,6 @@ Analysis includes:
 
 ## Optional Streamlit Dashboard
 
-If enabled:
-
 Run locally:
 
 ```bash
@@ -211,23 +174,6 @@ Features:
 - Year range filter
 - Variable selection
 - Interactive climate trend visualizations
-
----
-
-## References
-
-Data Sources:
-
-- NASA POWER Data Access Viewer  
-- World Bank Climate Knowledge Portal  
-- WMO State of Climate in Africa 2024  
-- IPCC Sixth Assessment Report (Africa)
-
-Documentation:
-
-- Streamlit Docs  
-- Conventional Commits  
-- GitHub Actions Documentation
 
 ---
 
@@ -245,4 +191,4 @@ To reproduce results:
 
 ## Author
 
-Developed as part of the 10 Academy Artificial Intelligence Mastery Challenge.
+Developed by Emebet Tadesse Fentie as part of the 10 Academy Artificial Intelligence Mastery Challenge.
